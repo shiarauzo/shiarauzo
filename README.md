@@ -17,7 +17,7 @@ I draw the interface or the 3D scene, then I build it in the browser.
 ### Where to find me
 
 - Portfolio: [shiara.dev](https://shiara.dev)
-- Co-founder of [Crafter Station](https://crafter.run)
+- Organized [Hack the Andes](https://hacktheandes.com) in Lima and wrote the [Hackathon Playbook](https://github.com/shiarauzo/hackathon-playbook)
 - Writing at [Research by Shiara](https://research.shiara.design)
 
 Find me on [LinkedIn](https://www.linkedin.com/in/shiara-arauzo/), [X](https://x.com/shiarauzo), and [Substack](https://substack.com/@shiaraarauzo).
